@@ -1,0 +1,35 @@
+========================================================================
+PORTFOLIO STRESS TESTING INTERPRETATION SUMMARY
+========================================================================
+Scenario Simulated:
+- Borrower Income Shock: -20% gross annual income across all applicants
+
+Macroeconomic Context:
+This scenario represents a moderate-to-severe recession. A 20% contraction
+in income simulates widespread wage cuts or reduced business earnings (for
+self-employed borrowers), leading to reduced repayment capacity.
+
+Credit Portfolio Impacts:
+
+1. Probability of Default (PD) Inflation:
+- Baseline Average Borrower PD: 9.77%
+- Stressed Average Borrower PD: 10.79%
+- Impact: Reducing borrower incomes inflates Debt-to-Income (DTI) ratios,
+  stretching borrower debt capacity. Our predictive credit model captures
+  these effects, resulting in a 10.4% relative increase
+  in default probability across the portfolio.
+
+2. Expected Loss (EL) Degradation:
+- Total Portfolio Exposure (EAD): $2,988,000.00
+- Baseline Expected Loss (EL): $82,542.72 (Loss Rate: 2.76%)
+- Stressed Expected Loss (EL): $95,513.78 (Loss Rate: 3.20%)
+- Total EL Increase: +$12,971.05 (relative increase of 15.7%)
+
+Strategic Risk Recommendations:
+1. Capital Provisioning: The credit committee must increase loan loss reserves
+   by $12,971.05 to cover potential write-offs in a downturn.
+2. Underwriting Tightening: For new loan originations, the bank should:
+   - Cap maximum baseline DTI at 35% (to build in a downturn cushion).
+   - Adjust risk pricing upwards for Medium and High risk applicants to reflect
+     recessionary loss expectations.
+========================================================================
